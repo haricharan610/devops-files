@@ -1,2 +1,2 @@
-CATALOGUE_HOST: catalogue.nadalla.store
+CATALOGUE_HOST: catalogue.backend-dev.nadalla.store
 REDIS_HOST: redis-dev.nadalla.store
