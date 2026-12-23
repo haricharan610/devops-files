@@ -1,2 +1,2 @@
-REDIS_HOST: redis.nadalla.store
-MONGODB_HOST: mongodb.nadalla.store
+REDIS_HOST: redis-dev.nadalla.store
+MONGODB_HOST: mongodb-dev.nadalla.store
