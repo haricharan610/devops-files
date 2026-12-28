@@ -1,2 +1,2 @@
 FROM almalinux:9
-RUN dnf install pip3 -y
+RUN dnf install python -y
