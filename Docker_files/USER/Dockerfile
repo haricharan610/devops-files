@@ -4,4 +4,4 @@ RUN useradd Haricharan
 
 USER Haricharan
 CMD ["google.com"]
-ENTRYPOINT ['ping']
+ENTRYPOINT ["ping"]
