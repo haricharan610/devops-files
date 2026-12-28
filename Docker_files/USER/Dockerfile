@@ -1,5 +1,5 @@
 FROM almalinux:9
-RUN dnf install git -y 
+RUN dnf install python -y 
 RUN useradd Haricharan
 
 USER Haricharan
