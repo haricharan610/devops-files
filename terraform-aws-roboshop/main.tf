@@ -35,7 +35,7 @@ resource "terraform_data" "main" {
   ]
   
   provisioner "file" {
-    source      = "bootstrap.sh"
+    source      = "${path.module}/bootstrap.sh"
     destination = "/tmp/${var.component}.sh"
   }
 

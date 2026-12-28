@@ -25,7 +25,7 @@ data "aws_ssm_parameter" "vpc_id" {
 }
 
 data "aws_ssm_parameter" "frontend_alb_sg_id" {
-  name = "/roboshop/dev/frontend_sg_id"
+  name = "/roboshop/dev/frontend_alb_sg_id"
 }
 
 data "aws_ssm_parameter" "public_subnet_ids" {
